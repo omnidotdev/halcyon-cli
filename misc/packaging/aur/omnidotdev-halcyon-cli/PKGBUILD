@@ -1,0 +1,23 @@
+# Maintainer: Omni <team@omni.dev>
+pkgname=omnidotdev-halcyon-cli
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Check a site or preview deployment with Halcyon"
+arch=('x86_64')
+url="https://halcyon.omni.dev"
+license=('Apache-2.0')
+depends=()
+makedepends=('cargo')
+source=("https://github.com/omnidotdev/halcyon-cli/archive/v$pkgver.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+  cd "halcyon-cli-$pkgver"
+  cargo build --release
+}
+
+package() {
+  cd "halcyon-cli-$pkgver"
+  install -Dm755 "target/release/halcyon" "$pkgdir/usr/bin/halcyon"
+  install -Dm644 "LICENSE.md" "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}
