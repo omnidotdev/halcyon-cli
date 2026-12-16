@@ -1,6 +1,6 @@
 {
   "name": "@omnidotdev/halcyon-cli",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "private": true,
   "description": "Check a site or preview deployment with Halcyon",
   "type": "module",
