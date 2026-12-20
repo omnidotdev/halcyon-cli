@@ -4,7 +4,7 @@
   "private": true,
   "description": "Check a site or preview deployment with Halcyon",
   "type": "module",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.5.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/omnidotdev/halcyon-cli.git"
