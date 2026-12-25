@@ -62,7 +62,7 @@ jobs:
           tar -czvf halcyon-${{ matrix.target }}.tar.gz halcyon
           mv halcyon-${{ matrix.target }}.tar.gz ../../../
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: halcyon-${{ matrix.target }}
           path: halcyon-${{ matrix.target }}.tar.gz
@@ -81,7 +81,7 @@ jobs:
           VERSION=$(jq -r '.version' package.json)
           echo "version=$VERSION" >> $GITHUB_OUTPUT
       - name: Download all artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           path: artifacts
       - name: Extract changelog for version
